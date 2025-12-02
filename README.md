@@ -15,20 +15,7 @@
   <img alt="GitHub User's stars" src="https://img.shields.io/github/stars/NinjaAndy33?style=flat" />
 </p>
 
----
+<h3 align="left">Skills</h3>
 
-### 📊 GitHub Stats
+[![My Skills](https://skillicons.dev/icons?i=js,py,nodejs,discordjs,css,html,react)](https://skillicons.dev)
 
-<div align="left">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=NinjaAndy33&show_icons=true&theme=tokyonight" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NinjaAndy33&layout=compact&theme=tokyonight" />
-
-</div>
-
----
-
-### 🛠️ Skills
-
-[![My Skills](https://skillicons.dev/icons?i=js,ts,py,nodejs,discordjs,react,cs,lua,html,css,docker)](https://skillicons.dev)
